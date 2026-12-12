@@ -12,6 +12,15 @@ bin-release/
 *.air
 *.ipa
 *.apk
+*# Dependencies & Environment
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Vite Build Output
+dist/
+*node_modules
 
 # Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
 # should NOT be excluded as they contain compiler settings and other important
